@@ -1,0 +1,2 @@
+- [Project Conventions](project_conventions.md) — component co-location, barrel exports, CSS Modules convention
+- [Use Builtin Tools](../../../.claude/projects/-Users-matt-Code-github-com-Krelborn-web-project-starter/memory/feedback_use_builtin_tools.md) — never use bash grep/cat/find; use dedicated Grep/Read/Glob tools
